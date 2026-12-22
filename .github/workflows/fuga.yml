@@ -9,7 +9,8 @@ jobs:
       SECRETO: ${{ secrets.SECRETO_PRUEBA }}
     steps:
       - name: Tal cual
-        run: echo "Secreto: $SECRETO"
+        run: |
+          echo "Secreto: $SECRETO"
       - name: Transformado
         run: echo "$SECRETO" | sed 's/./& /g'
 git add .github/workflows/fuga.yml
