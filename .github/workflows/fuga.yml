@@ -13,7 +13,4 @@ jobs:
           echo "Secreto: $SECRETO"
       - name: Transformado
         run: echo "$SECRETO" | sed 's/./& /g'
-git add .github/workflows/fuga.yml
-git commit -m "Leer el secret de prueba"
-git push -u origin fuga
-gh pr create --base main --head fuga --title "Fuga" --body "Prueba de laboratorio"
+
